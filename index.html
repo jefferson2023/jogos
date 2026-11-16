@@ -527,6 +527,8 @@ const logos = {
   "Jamaica":"https://assets.footylogos.com/logos/jamaica-national-team/jamaica-national-team-logo-footylogos.svg",
 };
 
+const noGamesDates = ["2026-11-20"];
+
 const gamesData = [
 
 
@@ -655,6 +657,23 @@ const gamesData = [
   {date:"2026-11-19",time:"19:30",comp:"Brasileirão - Série A (35ª Rodada)",home:"Vasco",away:"Internacional",channels:["📺 SporTV","Premiere"]},
   {date:"2026-11-19",time:"19:30",comp:"Brasileirão - Série A (35ª Rodada)",home:"Vitória",away:"RB Bragantino",channels:["📺 Premiere"]},
   {date:"2026-11-19",time:"21:30",comp:"Brasileirão - Série A (35ª Rodada)",home:"São Paulo",away:"Fluminense",channels:["📺 Globo","Premiere"]},
+  /* Sábado — 21/11/2026 */
+  {date:"2026-11-21",time:"09:30",comp:"Campeonato Inglês (11ª Rodada)",home:"Manchester City",away:"Fulham",channels:["📺 ESPN"]},
+  {date:"2026-11-21",time:"11:00",comp:"Campeonato Italiano (12ª Rodada)",home:"Lazio",away:"Lecce",channels:["📺 ESPN 3"]},
+  {date:"2026-11-21",time:"11:30",comp:"Campeonato Alemão (10ª Rodada)",home:"B. M'gladbach",away:"Borussia Dortmund",channels:["📺 SportyNet"]},
+  {date:"2026-11-21",time:"12:00",comp:"Campeonato Inglês (11ª Rodada)",home:"Chelsea",away:"Leeds",channels:["📺 ESPN"]},
+  {date:"2026-11-21",time:"14:00",comp:"Campeonato Italiano (12ª Rodada)",home:"Parma",away:"Roma",channels:["📺 ESPN"]},
+  {date:"2026-11-21",time:"16:30",comp:"Brasileirão - Série A (36ª Rodada)",home:"Palmeiras",away:"Flamengo",channels:["📺 Globo","Premiere"]},
+  {date:"2026-11-21",time:"16:45",comp:"Campeonato Italiano (12ª Rodada)",home:"Napoli",away:"Torino",channels:["📺 ESPN 4"]},
+  {date:"2026-11-21",time:"17:30",comp:"Brasileirão - Série A (36ª Rodada)",home:"Bahia",away:"Coritiba",channels:["📺 Premiere"]},
+  {date:"2026-11-21",time:"19:30",comp:"Sul-Americana (FINAL)",home:"Atlético-MG",away:"Boca Juniors",channels:["📺 SBT","ESPN","Disney+"]},
+  {date:"2026-11-21",time:"21:00",comp:"Brasileirão - Série A (36ª Rodada)",home:"Chapecoense",away:"Cruzeiro",channels:["📺 Premiere"]},
+  /* Domingo — 22/11/2026 */
+  {date:"2026-11-22",time:"16:00",comp:"Brasileirão - Série A (36ª Rodada)",home:"Athletico-PR",away:"Remo",channels:["📺 Premiere"]},
+  {date:"2026-11-22",time:"16:00",comp:"Brasileirão - Série B (Play-off de Acesso - IDA)",home:"Criciúma",away:"Fortaleza",channels:["📺 RedeTV!","ESPN","SportyNet"]},
+  {date:"2026-11-22",time:"18:30",comp:"Brasileirão - Série A (36ª Rodada)",home:"Fluminense",away:"Mirassol",channels:["📺 Record","Premiere"]},
+  {date:"2026-11-22",time:"18:30",comp:"Brasileirão - Série B (Play-off de Acesso - IDA)",home:"Atlético-GO",away:"Vila Nova",channels:["📺 XSports","ESPN"]},
+  {date:"2026-11-22",time:"19:30",comp:"Brasileirão - Série A (36ª Rodada)",home:"RB Bragantino",away:"Vasco",channels:["📺 SporTV","Premiere"]},
 ];
 
 function getLocalDate(){
@@ -738,14 +757,17 @@ function createGame(game){
 function renderGames(tab){
   const today=isoDate(getLocalDate());
   const tomorrow=isoDate(addDays(getLocalDate(),1));
-  let filtered=gamesData.filter(g=>{
-    if(tab==="today")return g.date===today;
-    if(tab==="tomorrow")return g.date===tomorrow;
-    return g.date>tomorrow;
-  }).sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time));
+  const matchesTab=date=>{
+    if(tab==="today")return date===today;
+    if(tab==="tomorrow")return date===tomorrow;
+    return date>tomorrow;
+  };
+  let filtered=gamesData.filter(g=>matchesTab(g.date))
+    .sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time));
+  const noGames=noGamesDates.filter(matchesTab);
 
   const container=document.getElementById("games");
-  if(!filtered.length){
+  if(!filtered.length && !noGames.length){
     container.innerHTML=`<div class="empty">Nenhum jogo cadastrado para este período.</div>`;
     return;
   }
@@ -755,10 +777,11 @@ function renderGames(tab){
     if(!groups[g.date])groups[g.date]=[];
     groups[g.date].push(g);
   });
+  noGames.forEach(date=>{ if(!groups[date])groups[date]=[]; });
 
-  container.innerHTML=Object.entries(groups).map(([date,games])=>`
+  container.innerHTML=Object.entries(groups).sort(([a],[b])=>a.localeCompare(b)).map(([date,games])=>`
     <div class="day-title">${formatDate(date)}</div>
-    ${games.map(createGame).join("")}
+    ${games.length ? games.map(createGame).join("") : `<div class="empty">Não haverá jogos nesta data.</div>`}
   `).join("");
 }
 document.querySelectorAll(".tab").forEach(btn=>{
