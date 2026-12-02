@@ -536,7 +536,7 @@ const gamesData = [
   
   {date:"2026-12-06",time:"12:15",comp:"Campeonato Espanhol (15ª Rodada)",home:"Athletic Bilbao",away:"Real Madrid",channels:["📺 Cazé TV"]},
   
-  {date:"2026-12-06",time:"13:30",comp:"Campeonato Inglês (13ª Rodada)",home:"Tottenham",away:"Arsenal",channels:["📺 Disney+"]},
+  {date:"2026-12-06",time:"13:30",comp:"Campeonato Inglês (13ª Rodada)",home:"Tottenham",away:"Arsenal",channels:["📺 ESPN"]},
   
   {date:"2026-12-06",time:"14:00",comp:"Campeonato Italiano (14ª Rodada)",home:"Juventus",away:"Udinese",channels:["📺 Disney+"]},
   
@@ -582,7 +582,7 @@ const gamesData = [
   
   {date:"2026-12-03",time:"15:00",comp:"Copa do Rei (32 avos de final)",home:"Atlético Paso",away:"Sevilla",channels:["📺 ESPN 4"]},
   
-  {date:"2026-12-03",time:"14:30",comp:"Campeonato Saudita (14ª Rodada)",home:"Al-Hilal",away:"Al-Diriyah",channels:["📺 BandSports"]},
+  {date:"2026-12-03",time:"14:30",comp:"Campeonato Saudita (14ª Rodada)",home:"Al-Hilal",away:"Al-Diriyah",channels:["📺 XSports","📺 BandSports"]},
   
 {date:"2026-11-25",time:"14:45",comp:"Champions League (Fase de Liga - 5ª R)",home:"Sabah Baku",away:"Barcelona",channels:["📺 TNT","HBO Max"]},
 {date:"2026-11-25",time:"14:45",comp:"Champions League (Fase de Liga - 5ª R)",home:"Slavia Praga",away:"Villarreal",channels:["📺 Space","HBO Max"]},
@@ -813,6 +813,16 @@ const gamesData = [
   {date:"2026-12-02",time:"21:30",comp:"Brasileirão - Série A (38ª Rodada)",home:"Grêmio",away:"Mirassol",channels:["📺 Globo (RS)","Premiere"]},
   {date:"2026-12-02",time:"21:30",comp:"Brasileirão - Série A (38ª Rodada)",home:"Bahia",away:"Atlético-MG",channels:["📺 Globo (BA e MG)","Premiere"]},
   {date:"2026-12-02",time:"21:30",comp:"Brasileirão - Série A (38ª Rodada)",home:"Remo",away:"Corinthians",channels:["📺 Globo (PA, SP e parte da rede)","Premiere"]},
+
+  /* Sexta-feira — 04/12/2026 */
+  {date:"2026-12-04",time:"14:00",comp:"Campeonato Turco (14ª Rodada)",home:"Galatasaray",away:"Rizespor",channels:["📺 ESPN 4"]},
+  {date:"2026-12-04",time:"14:30",comp:"Campeonato Saudita (14ª Rodada)",home:"Al-Nassr",away:"Al-Qadsiah",channels:["📺 GOAT"]},
+  {date:"2026-12-04",time:"16:45",comp:"Campeonato Italiano (14ª Rodada)",home:"Bologna",away:"Roma",channels:["📺 ESPN"]},
+  {date:"2026-12-04",time:"16:45",comp:"Campeonato Francês (13ª Rodada)",home:"Toulouse",away:"PSG",channels:["📺 XSports"]},
+  {date:"2026-12-04",time:"17:15",comp:"Campeonato Português (13ª Rodada)",home:"Sporting",away:"Marítimo",channels:["📺 ESPN 4"]},
+
+  /* Quinta-feira — 03/12/2026 */
+  {date:"2026-12-03",time:"17:00",comp:"Copa Itália (Oitavas de final)",home:"Juventus",away:"Sassuolo",channels:["📺 SportyNet"]},
 ];
 
 function getLocalDate(){
@@ -846,7 +856,7 @@ function createCompetitionLogo(comp){
     else if(c.includes("afc champions")) src=competitionLogos["AFC Champions League"];
     else if(c.includes("libertadores")) src=competitionLogos["CONMEBOL Libertadores"];
     else if(c.includes("sul-americana")) src=competitionLogos["CONMEBOL Sul-Americana"];
-    else if(c.includes("liga saudita")) src=competitionLogos["Liga Saudita"];
+    else if(c.includes("liga saudita") || c.includes("campeonato saudita")) src=competitionLogos["Liga Saudita"];
     else if(c.includes("copa do brasil")) src=competitionLogos["Copa do Brasil"];
     else if(c.includes("copa da liga inglesa")) src=competitionLogos["Copa da Liga Inglesa"];
     else if(c.includes("série a")) src=competitionLogos["Brasileirão Série A"];
