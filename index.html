@@ -645,9 +645,14 @@ const logos = {
   "Nacional":"https://assets.footylogos.com/logos/cd-nacional-madeira/cd-nacional-madeira-logo-footylogos.svg",
 };
 
-const noGamesDates = ["2026-12-23","2026-12-24","2026-12-25","2026-11-20"];
+const noGamesDates = ["2026-12-23","2026-12-24","2026-12-25"];
 
 const gamesData = [
+  /* Terça-feira — 29/12/2026 */
+  {date:"2026-12-29",time:"16:30",comp:"Campeonato Inglês (18ª Rodada)",home:"Tottenham",away:"Brighton",channels:["📺 ESPN 4"]},
+  {date:"2026-12-29",time:"16:30",comp:"Campeonato Inglês (18ª Rodada)",home:"Hull City",away:"Leeds",channels:["📺 Disney+"]},
+  {date:"2026-12-29",time:"17:15",comp:"Campeonato Inglês (18ª Rodada)",home:"Everton",away:"Manchester City",channels:["📺 ESPN"]},
+  {date:"2026-12-29",time:"17:45",comp:"Campeonato Português (16ª Rodada)",home:"Benfica",away:"Sporting",channels:["📺 ESPN 4"]},
   /* Segunda-feira — 28/12/2026 */
   {date:"2026-12-28",time:"15:00",comp:"Campeonato Português (Liga Portugal)",home:"Marítimo",away:"Sporting Braga",channels:["📺 ESPN"]},
   {date:"2026-12-28",time:"15:45",comp:"Campeonato Português (Liga Portugal)",home:"Gil Vicente",away:"Arouca",channels:["📺 Sport TV3"]},
@@ -672,235 +677,29 @@ const gamesData = [
   {date:"2026-12-22",time:"17:00",comp:"Supercopa da Itália (FINAL)",home:"Internazionale",away:"Lazio",channels:["📺 SportyNet"]},
   {date:"2026-12-22",time:"17:45",comp:"Campeonato Português (15ª Rodada)",home:"Sporting",away:"Estoril",channels:["📺 ESPN"]},
   /* Segunda-feira — 21/12/2026 */
-  {date:"2026-12-21",time:"14:00",comp:"Campeonato Turco (16ª Rodada)",home:"Trabzonspor",away:"Kocaelispor",channels:["📺 ESPN 3"]},
-  {date:"2026-12-21",time:"14:00",comp:"Campeonato Saudita (9ª Rodada)",home:"Al-Ittihad",away:"Al-Shabab",channels:["📺 YouTube (GOAT)"]},
-  {date:"2026-12-21",time:"15:45",comp:"Campeonato Português (15ª Rodada)",home:"Rio Ave",away:"Benfica",channels:["📺 ESPN 4"]},
-  {date:"2026-12-21",time:"17:00",comp:"Campeonato Inglês (16ª Rodada)",home:"Chelsea",away:"Aston Villa",channels:["📺 ESPN"]},
-  {date:"2026-12-21",time:"17:00",comp:"Campeonato Espanhol (17ª Rodada)",home:"Athletic Bilbao",away:"Betis",channels:["📺 SportyNet"]},
-  {date:"2026-12-21",time:"17:45",comp:"Campeonato Português (15ª Rodada)",home:"Famalicão",away:"Porto",channels:["📺 ESPN 4"]},
   /* Domingo — 20/12/2026 */
-  {date:"2026-12-20",time:"11:00",comp:"Campeonato Inglês (16ª Rodada)",home:"Brighton",away:"Ipswich Town",channels:["📺 ESPN"]},
-  {date:"2026-12-20",time:"11:00",comp:"Campeonato Inglês (16ª Rodada)",home:"Nottingham Forest",away:"Everton",channels:["📺 ESPN 4"]},
-  {date:"2026-12-20",time:"12:45",comp:"Campeonato Neerlandês (17ª Rodada)",home:"Go Ahead Eagles",away:"Ajax",channels:["📺 ESPN 3"]},
-  {date:"2026-12-20",time:"13:00",comp:"Campeonato Turco (16ª Rodada)",home:"Besiktas",away:"Rizespor",channels:["📺 ESPN 4"]},
-  {date:"2026-12-20",time:"13:30",comp:"Campeonato Inglês (16ª Rodada)",home:"Arsenal",away:"Manchester United",channels:["📺 ESPN"]},
-  {date:"2026-12-20",time:"15:30",comp:"Paulista Feminino (FINAL - VOLTA)",home:"Ferroviária",away:"Palmeiras",channels:["📺 Globo (SP)","📺 SporTV"]},
-  {date:"2026-12-20",time:"16:00",comp:"Campeonato Neerlandês (17ª Rodada)",home:"PSV",away:"PEC Zwolle",channels:["📺 ESPN 3"]},
-  {date:"2026-12-20",time:"16:00",comp:"Copa da Rainha (Oitavas de final)",home:"Logroño",away:"Barcelona",channels:["📺 ESPN"]},
-  {date:"2026-12-20",time:"16:45",comp:"Campeonato Italiano (16ª Rodada)",home:"Atalanta",away:"Napoli",channels:["📺 Disney+"]},
-  {date:"2026-12-20",time:"17:00",comp:"Campeonato Espanhol (17ª Rodada)",home:"Dep. A Coruña",away:"Real Madrid",channels:["📺 Cazé TV"]},
 
   /* Sábado — 19/12/2026 */
-  {date:"2026-12-19",time:"09:30",comp:"Campeonato Inglês (16ª Rodada)",home:"Brentford",away:"Newcastle",channels:["📺 ESPN"]},
-  {date:"2026-12-19",time:"09:30",comp:"Campeonato Inglês (2ª div.) (22ª Rodada)",home:"Birmingham",away:"West Ham",channels:["📺 ESPN 4"]},
-  {date:"2026-12-19",time:"10:00",comp:"Campeonato Espanhol (17ª Rodada)",home:"Sevilla",away:"Racing Santander",channels:["📺 Cazé TV"]},
-  {date:"2026-12-19",time:"12:00",comp:"Campeonato Inglês (16ª Rodada)",home:"Bournemouth",away:"Coventry City",channels:["📺 ESPN"]},
-  {date:"2026-12-19",time:"12:00",comp:"Campeonato Inglês (16ª Rodada)",home:"Leeds",away:"Fulham",channels:["📺 ESPN 4"]},
-  {date:"2026-12-19",time:"12:00",comp:"Campeonato Inglês (16ª Rodada)",home:"Manchester City",away:"Hull City",channels:["📺 Disney+"]},
-  {date:"2026-12-19",time:"12:15",comp:"Campeonato Espanhol (17ª Rodada)",home:"Valencia",away:"Espanyol",channels:["📺 Cazé TV"]},
-  {date:"2026-12-19",time:"13:00",comp:"Campeonato Turco (16ª Rodada)",home:"Galatasaray",away:"Alanyaspor",channels:["📺 ESPN 2"]},
-  {date:"2026-12-19",time:"14:00",comp:"Campeonato Italiano (16ª Rodada)",home:"Milan",away:"Como",channels:["📺 Disney+"]},
-  {date:"2026-12-19",time:"14:30",comp:"Campeonato Inglês (16ª Rodada)",home:"Liverpool",away:"Tottenham",channels:["📺 ESPN"]},
-  {date:"2026-12-19",time:"14:30",comp:"Campeonato Espanhol (17ª Rodada)",home:"Osasuna",away:"Villarreal",channels:["📺 Cazé TV"]},
-  {date:"2026-12-19",time:"15:00",comp:"Copa da Rainha (Oitavas de final)",home:"Argual",away:"Real Madrid",channels:["📺 ESPN 4"]},
-  {date:"2026-12-19",time:"16:45",comp:"Campeonato Italiano (16ª Rodada)",home:"Roma",away:"Juventus",channels:["📺 ESPN"]},
-  {date:"2026-12-19",time:"17:00",comp:"Campeonato Espanhol (17ª Rodada)",home:"Barcelona",away:"Real Sociedad",channels:["📺 Cazé TV"]},
 
   /* Sexta-feira — 18/12/2026 */
-  {date:"2026-12-18",time:"14:00",comp:"Campeonato Turco (16ª Rodada)",home:"Kasimpasa",away:"Fenerbahçe",channels:["📺 ESPN 4"]},
-  {date:"2026-12-18",time:"14:30",comp:"Campeonato Italiano (16ª Rodada)",home:"Frosinone",away:"Lazio",channels:["📺 ESPN"]},
-  {date:"2026-12-18",time:"16:30",comp:"Campeonato Alemão (14ª Rodada)",home:"Bayern de Munique",away:"Werder Bremen",channels:["📺 SporTV","📺 XSports"]},
-  {date:"2026-12-18",time:"16:30",comp:"Campeonato Italiano (2ª div.) (18ª Rodada)",home:"Hellas Verona",away:"Cremonese",channels:["📺 SportyNet"]},
-  {date:"2026-12-18",time:"16:45",comp:"Campeonato Italiano (16ª Rodada)",home:"Lecce",away:"Internazionale",channels:["📺 ESPN"]},
-  {date:"2026-12-18",time:"17:00",comp:"Campeonato Inglês (2ª div.) (22ª Rodada)",home:"West Brom",away:"Sheffield United",channels:["📺 ESPN 4"]},
 
   /* Quinta-feira — 17/12/2026 */
-  {date:"2026-12-17",time:"13:00",comp:"Campeonato Saudita (16ª Rodada)",home:"Al-Hilal",away:"Abha",channels:["📺 XSports"]},
-  {date:"2026-12-17",time:"15:00",comp:"Copa do Rei (16 avos de final)",home:"Andorra",away:"Tenerife",channels:["📺 Disney+"]},
-  {date:"2026-12-17",time:"15:00",comp:"Copa do Rei (16 avos de final)",home:"Cádiz",away:"Sporting Gijón",channels:["📺 Disney+"]},
-  {date:"2026-12-17",time:"17:00",comp:"Copa do Rei (16 avos de final)",home:"Real Ávila",away:"Real Madrid",channels:["📺 ESPN"]},
-  {date:"2026-12-17",time:"17:00",comp:"Copa do Rei (16 avos de final)",home:"Granada",away:"Athletic Bilbao",channels:["📺 Disney+"]},
-  {date:"2026-12-17",time:"17:00",comp:"Copa da Liga Inglesa (Quartas de final)",home:"Fleetwood",away:"Everton",channels:["📺 ESPN 4"]},
 
   /* Quarta-feira — 16/12/2026 */
-  {date:"2026-12-16",time:"13:00",comp:"Intercontinental FIFA (FINAL)",home:"PSG",away:"Mamelodi Sundowns",channels:["📺 SporTV"]},
-  {date:"2026-12-16",time:"14:30",comp:"Campeonato Saudita (16ª Rodada)",home:"Al-Fayha",away:"Al-Nassr",channels:["📺 XSports"]},
-  {date:"2026-12-16",time:"17:00",comp:"Copa do Rei (16 avos de final)",home:"Arosa",away:"Atlético de Madrid",channels:["📺 ESPN 4"]},
-  {date:"2026-12-16",time:"17:00",comp:"Copa Itália (Oitavas de final)",home:"Napoli",away:"Fiorentina",channels:["📺 SportyNet"]},
-  {date:"2026-12-16",time:"17:00",comp:"Copa da Liga Inglesa (Quartas de final)",home:"Liverpool",away:"Bournemouth",channels:["📺 ESPN"]},
-  {date:"2026-12-16",time:"17:00",comp:"Women's Champions League (Fase de Liga - 6ª R)",home:"Bayern de Munique",away:"Barcelona",channels:["📺 ESPN 2"]},
-  {date:"2026-12-16",time:"17:00",comp:"Women's Champions League (Fase de Liga - 6ª R)",home:"Roma",away:"Real Madrid",channels:["📺 ESPN 3"]},
 
   /* Terça-feira — 15/12/2026 */
-  {date:"2026-12-15",time:"14:30",comp:"Campeonato Saudita (16ª Rodada)",home:"Al-Ahli",away:"Al-Ettifaq",channels:["📺 SporTV"]},
-  {date:"2026-12-15",time:"15:00",comp:"Copa do Rei (16 avos de final)",home:"Zamora",away:"Betis",channels:["📺 ESPN 2"]},
-  {date:"2026-12-15",time:"15:00",comp:"Copa do Rei (16 avos de final)",home:"CE Europa",away:"Málaga",channels:["📺 Disney+"]},
-  {date:"2026-12-15",time:"17:00",comp:"Copa do Rei (16 avos de final)",home:"Zaragoza",away:"Barcelona",channels:["📺 ESPN"]},
-  {date:"2026-12-15",time:"17:00",comp:"Copa do Rei (16 avos de final)",home:"Antequera",away:"Villarreal",channels:["📺 Disney+"]},
-  {date:"2026-12-15",time:"17:00",comp:"Copa do Rei (16 avos de final)",home:"Cartagena",away:"Sevilla",channels:["📺 Disney+"]},
-  {date:"2026-12-15",time:"17:00",comp:"Copa Itália (Oitavas de final)",home:"Bologna",away:"Palermo",channels:["📺 SportyNet"]},
-  {date:"2026-12-15",time:"17:00",comp:"Copa da Liga Inglesa (Quartas de final)",home:"Manchester City",away:"Bradford",channels:["📺 ESPN 4"]},
-  {date:"2026-12-15",time:"20:00",comp:"Supercopa do Brasil sub-17 (FINAL)",home:"Corinthians",away:"Athletico-PR",channels:["📺 SporTV"]},
 
   /* Segunda-feira — 14/12/2026 */
-  {date:"2026-12-14",time:"14:30",comp:"Campeonato Italiano (15ª Rodada)",home:"Atalanta",away:"Genoa",channels:["📺 Disney+"]},
-  {date:"2026-12-14",time:"16:45",comp:"Campeonato Italiano (15ª Rodada)",home:"Juventus",away:"Monza",channels:["📺 Disney+"]},
-  {date:"2026-12-14",time:"17:00",comp:"Campeonato Inglês (15ª Rodada)",home:"Hull City",away:"Tottenham",channels:["📺 ESPN"]},
-  {date:"2026-12-14",time:"17:00",comp:"Campeonato Espanhol (16ª Rodada)",home:"Espanyol",away:"Celta de Vigo",channels:["📺 Cazé TV"]},
-  {date:"2026-12-14",time:"17:15",comp:"Campeonato Português (14ª Rodada)",home:"Benfica",away:"Braga",channels:["📺 ESPN 4"]},
 
   /* Domingo — 13/12/2026 */
-  {date:"2026-12-13",time:"08:30",comp:"Campeonato Italiano (15ª Rodada)",home:"Lazio",away:"Roma",channels:["📺 ESPN"]},
-  {date:"2026-12-13",time:"10:00",comp:"Campeonato Espanhol (16ª Rodada)",home:"Atlético de Madrid",away:"Valencia",channels:["📺 SportyNet"]},
-  {date:"2026-12-13",time:"10:30",comp:"Campeonato Neerlandês (16ª Rodada)",home:"Groningen",away:"Feyenoord",channels:["📺 ESPN 2"]},
-  {date:"2026-12-13",time:"11:00",comp:"Campeonato Inglês (15ª Rodada)",home:"Brighton",away:"Everton",channels:["📺 ESPN"]},
-  {date:"2026-12-13",time:"11:00",comp:"Campeonato Inglês (15ª Rodada)",home:"Sunderland",away:"Nottingham Forest",channels:["📺 ESPN 4"]},
-  {date:"2026-12-13",time:"11:00",comp:"Campeonato Inglês (15ª Rodada)",home:"Arsenal",away:"Bournemouth",channels:["📺 Disney+"]},
-  {date:"2026-12-13",time:"11:00",comp:"Campeonato Italiano (15ª Rodada)",home:"Internazionale",away:"Torino",channels:["📺 Disney+"]},
-  {date:"2026-12-13",time:"12:15",comp:"Campeonato Espanhol (16ª Rodada)",home:"Dep. A Coruña",away:"Athletic Bilbao",channels:["📺 Cazé TV"]},
-  {date:"2026-12-13",time:"13:30",comp:"Campeonato Inglês (15ª Rodada)",home:"Coventry City",away:"Aston Villa",channels:["📺 ESPN"]},
-  {date:"2026-12-13",time:"16:00",comp:"Campeonato Inglês (15ª Rodada)",home:"Crystal Palace",away:"Manchester United",channels:["📺 Disney+"]},
-  {date:"2026-12-13",time:"16:00",comp:"Paulista Feminino (Semifinal - VOLTA)",home:"Palmeiras",away:"São Paulo",channels:["📺 SporTV"]},
-  {date:"2026-12-13",time:"16:45",comp:"Campeonato Italiano (15ª Rodada)",home:"Napoli",away:"Milan",channels:["📺 ESPN"]},
-  {date:"2026-12-13",time:"17:00",comp:"Campeonato Espanhol (16ª Rodada)",home:"Real Madrid",away:"Osasuna",channels:["📺 Cazé TV"]},
-  {date:"2026-12-13",time:"17:30",comp:"Amistoso",home:"Estados Unidos",away:"Jamaica",channels:["📺 ESPN 3"]},
   /* Sábado — 12/12/2026 */
-  {date:"2026-12-12",time:"09:30",comp:"Campeonato Inglês (2ª div. - 21ª Rodada)",home:"Stoke City",away:"West Brom",channels:["📺 ESPN"]},
-  {date:"2026-12-12",time:"11:30",comp:"Campeonato Alemão (13ª Rodada)",home:"Borussia Dortmund",away:"Augsburg",channels:["📺 SportyNet"]},
-  {date:"2026-12-12",time:"12:00",comp:"Campeonato Inglês (15ª Rodada)",home:"Liverpool",away:"Leeds",channels:["📺 ESPN"]},
-  {date:"2026-12-12",time:"13:00",comp:"Campeonato Turco (15ª Rodada)",home:"Eyupspor",away:"Galatasaray",channels:["📺 ESPN 3"]},
-  {date:"2026-12-12",time:"13:15",comp:"Campeonato Francês (14ª Rodada)",home:"PSG",away:"Paris FC",channels:["📺 Cazé TV"]},
-  {date:"2026-12-12",time:"14:00",comp:"Intercontinental FIFA (Challenger Cup)",home:"Palmeiras",away:"Mamelodi Sundowns",channels:["📺 SporTV"]},
-  {date:"2026-12-12",time:"14:30",comp:"Campeonato Inglês (15ª Rodada)",home:"Manchester City",away:"Chelsea",channels:["📺 ESPN"]},
-  {date:"2026-12-12",time:"14:30",comp:"Campeonato Saudita (15ª Rodada)",home:"Al-Nassr",away:"Al-Shabab",channels:["📺 Band"]},
-  {date:"2026-12-12",time:"16:45",comp:"Campeonato Italiano (15ª Rodada)",home:"Como",away:"Bologna",channels:["📺 ESPN"]},
-  {date:"2026-12-12",time:"17:30",comp:"Campeonato Português (14ª Rodada)",home:"Gil Vicente",away:"Sporting",channels:["📺 ESPN 4"]},
-  {date:"2026-12-12",time:"19:00",comp:"Campeonato Argentino (Clausura - FINAL)",home:"River Plate",away:"Rosario Central",channels:["📺 ESPN"]},
   /* Sexta-feira — 11/12/2026 */
-  {date:"2026-12-11",time:"11:50",comp:"Campeonato Saudita (15ª Rodada)",home:"Al-Kholood",away:"Al-Hilal",channels:["📺 XSports"]},
-  {date:"2026-12-11",time:"14:00",comp:"Campeonato Turco (15ª Rodada)",home:"Corum",away:"Amedspor",channels:["📺 Disney+"]},
-  {date:"2026-12-11",time:"14:30",comp:"Campeonato Saudita (15ª Rodada)",home:"Al-Ittihad",away:"Al-Ahli",channels:["📺 XSports"]},
-  {date:"2026-12-11",time:"16:30",comp:"Campeonato Alemão (13ª Rodada)",home:"Hamburgo",away:"Schalke 04",channels:["📺 SportyNet"]},
-  {date:"2026-12-11",time:"16:45",comp:"Campeonato Italiano (15ª Rodada)",home:"Udinese",away:"Frosinone",channels:["📺 ESPN 4"]},
-  {date:"2026-12-11",time:"16:45",comp:"Campeonato Francês (14ª Rodada)",home:"Auxerre",away:"Toulouse",channels:["📺 Cazé TV"]},
-  {date:"2026-12-11",time:"17:00",comp:"Campeonato Espanhol (16ª Rodada)",home:"Elche",away:"Sevilla",channels:["📺 Cazé TV"]},
-  {date:"2026-12-11",time:"17:00",comp:"Campeonato Inglês (2ª div. - 21ª Rodada)",home:"Bolton Wanderers",away:"Wrexham",channels:["📺 ESPN"]},
-  {date:"2026-12-11",time:"17:15",comp:"Campeonato Português (14ª Rodada)",home:"Académico Viseu",away:"Arouca",channels:["📺 Disney+"]},
 
   /* Sábado — 12/12/2026 (jogo informado às 01:00) */
-  {date:"2026-12-12",time:"01:00",comp:"Campeonato Australiano (9ª Rodada)",home:"Auckland FC",away:"Sydney FC",channels:["📺 YouTube (Canal Gol BR)"]},
 
   /* Quinta-feira — 10/12/2026 */
-  {date:"2026-12-10",time:"14:30",comp:"Campeonato Saudita (15ª Rodada)",home:"Al-Diriyah",away:"Al-Fayha",channels:["📺 YouTube (GOAT)"]},
-  {date:"2026-12-10",time:"14:45",comp:"Europa League (Fase de Liga - 6ª Rodada)",home:"Hapoel Beer Sheva",away:"Juventus",channels:["📺 Cazé TV"]},
-  {date:"2026-12-10",time:"14:45",comp:"Europa League (Fase de Liga - 6ª Rodada)",home:"Jagiellonia",away:"Crystal Palace",channels:["📺 Cazé TV"]},
-  {date:"2026-12-10",time:"14:45",comp:"Europa League (Fase de Liga - 6ª Rodada)",home:"Olympique de Marseille",away:"Celta de Vigo",channels:["📺 Cazé TV"]},
-  {date:"2026-12-10",time:"14:45",comp:"Europa League (Fase de Liga - 6ª Rodada)",home:"Omonia",away:"Celtic",channels:["📺 Cazé TV"]},
-  {date:"2026-12-10",time:"14:45",comp:"Conference League (Fase de Liga - 5ª Rodada)",home:"Riga",away:"Atalanta",channels:["📺 Cazé TV"]},
-  {date:"2026-12-10",time:"17:00",comp:"Europa League (Fase de Liga - 6ª Rodada)",home:"Milan",away:"Sunderland",channels:["📺 Cazé TV"]},
-  {date:"2026-12-10",time:"17:00",comp:"Europa League (Fase de Liga - 6ª Rodada)",home:"Bournemouth",away:"Viktoria Plzen",channels:["📺 Cazé TV"]},
-  {date:"2026-12-10",time:"17:00",comp:"Europa League (Fase de Liga - 6ª Rodada)",home:"Lyon",away:"Union Saint-Gilloise",channels:["📺 Cazé TV"]},
-  {date:"2026-12-10",time:"17:00",comp:"Europa League (Fase de Liga - 6ª Rodada)",home:"Real Sociedad",away:"Torreense",channels:["📺 Cazé TV"]},
-  {date:"2026-12-10",time:"17:00",comp:"Europa League (Fase de Liga - 6ª Rodada)",home:"Benfica",away:"OFI Crete",channels:["📺 Cazé TV"]},
-  {date:"2026-12-10",time:"17:00",comp:"Conference League (Fase de Liga - 5ª Rodada)",home:"Brighton",away:"Monaco",channels:["📺 Cazé TV"]},
-  {date:"2026-12-10",time:"17:00",comp:"Campeonato Inglês (3ª div. - 19ª Rodada)",home:"Leicester",away:"Sheffield Wednesday",channels:["📺 ESPN 4"]},
-  {date:"2026-12-10",time:"19:00",comp:"Paulista Feminino (Semifinal)",home:"São Paulo",away:"Palmeiras",channels:["📺 SporTV"]},
 
   /* Quarta-feira — 09/12/2026 */
-  {date:"2026-12-09",time:"13:00",comp:"AFC Champions League 2 (6ª Rodada)",home:"Al-Rayyan",away:"Al-Taawon",channels:["📺 Disney+"]},
-  {date:"2026-12-09",time:"14:00",comp:"Intercontinental FIFA (Derby das Américas)",home:"Palmeiras",away:"Toluca",channels:["📺 SporTV"]},
-  {date:"2026-12-09",time:"14:45",comp:"Champions League (Fase de Liga - 6ª Rodada)",home:"Betis",away:"Como",channels:["📺 TNT"]},
-  {date:"2026-12-09",time:"14:45",comp:"Champions League (Fase de Liga - 6ª Rodada)",home:"Slovan Bratislava",away:"Shakhtar",channels:["📺 Space"]},
-  {date:"2026-12-09",time:"16:00",comp:"Campeonato Italiano (2ª div. - 16ª Rodada)",home:"Palermo",away:"Cremonese",channels:["📺 SportyNet"]},
-  {date:"2026-12-09",time:"17:00",comp:"Champions League (Fase de Liga - 6ª Rodada)",home:"Liverpool",away:"Porto",channels:["📺 TNT"]},
-  {date:"2026-12-09",time:"17:00",comp:"Champions League (Fase de Liga - 6ª Rodada)",home:"PSV",away:"Atlético de Madrid",channels:["📺 Space"]},
-  {date:"2026-12-09",time:"17:00",comp:"Champions League (Fase de Liga - 6ª Rodada)",home:"Arsenal",away:"Real Madrid",channels:["📺 HBO MAX"]},
-  {date:"2026-12-09",time:"17:00",comp:"Champions League (Fase de Liga - 6ª Rodada)",home:"Borussia Dortmund",away:"Internazionale",channels:["📺 HBO MAX"]},
-  {date:"2026-12-09",time:"17:00",comp:"Champions League (Fase de Liga - 6ª Rodada)",home:"LASK Linz",away:"Fenerbahçe",channels:["📺 HBO MAX"]},
-  {date:"2026-12-09",time:"17:00",comp:"Champions League (Fase de Liga - 6ª Rodada)",home:"Lens",away:"Bodo/Glimt",channels:["📺 HBO MAX"]},
-  {date:"2026-12-09",time:"17:00",comp:"Champions League (Fase de Liga - 6ª Rodada)",home:"Stuttgart",away:"Lille",channels:["📺 HBO MAX"]},
-  {date:"2026-12-09",time:"17:00",comp:"Campeonato Inglês (2ª div. - 20ª Rodada)",home:"Southampton",away:"Burnley",channels:["📺 ESPN 4"]},
-  {date:"2026-12-09",time:"20:30",comp:"Paulista Feminino (Semifinal)",home:"RB Bragantino",away:"Ferroviária",channels:["📺 SportTV"]},
-
-  {date:"2026-12-08",time:"13:00",comp:"AFC Champions League (6ª Rodada)",home:"Al-Gharafa",away:"Al-Nassr",channels:["📺 ESPN 4"]},
-  {date:"2026-12-08",time:"14:45",comp:"Champions League (Fase de Liga - 6ª Rodada)",home:"Villarreal",away:"Sabah Baku",channels:["📺 TNT"]},
-  {date:"2026-12-08",time:"14:45",comp:"Champions League (Fase de Liga - 6ª Rodada)",home:"Viking",away:"Feyenoord",channels:["📺 Space"]},
-  {date:"2026-12-08",time:"17:00",comp:"Champions League (Fase de Liga - 6ª Rodada)",home:"Barcelona",away:"Manchester City",channels:["📺 SBT","📺 TNT"]},
-  {date:"2026-12-08",time:"17:00",comp:"Champions League (Fase de Liga - 6ª Rodada)",home:"Manchester United",away:"RB Leipzig",channels:["📺 Space"]},
-  {date:"2026-12-08",time:"17:00",comp:"Champions League (Fase de Liga - 6ª Rodada)",home:"AEK",away:"Galatasaray",channels:["📺 HBO MAX"]},
-  {date:"2026-12-08",time:"17:00",comp:"Champions League (Fase de Liga - 6ª Rodada)",home:"Roma",away:"Sporting",channels:["📺 HBO MAX"]},
-  {date:"2026-12-08",time:"17:00",comp:"Champions League (Fase de Liga - 6ª Rodada)",home:"Aston Villa",away:"PSG",channels:["📺 YouTube (TNT Sports)"]},
-  {date:"2026-12-08",time:"17:00",comp:"Champions League (Fase de Liga - 6ª Rodada)",home:"Bayern de Munique",away:"Slavia Praga",channels:["📺 HBO MAX"]},
-  {date:"2026-12-08",time:"17:00",comp:"Champions League (Fase de Liga - 6ª Rodada)",home:"Napoli",away:"Club Brugge",channels:["📺 HBO MAX"]},
-  {date:"2026-12-08",time:"17:00",comp:"Campeonato Inglês (2ª div. - 20ª Rodada)",home:"West Ham",away:"Middlesbrough",channels:["📺 ESPN"]},
-  {date:"2026-12-07",time:"14:30",comp:"Campeonato Italiano (14ª Rodada)",home:"Venezia",away:"Sassuolo",channels:["📺 Disney+"]},
-  {date:"2026-12-07",time:"15:15",comp:"AFC Champions League (Fase de Liga - 6ª Rodada)",home:"Al-Hilal",away:"Al Ain",channels:["📺 ESPN 4"]},
-  {date:"2026-12-07",time:"16:45",comp:"Campeonato Italiano (14ª Rodada)",home:"Fiorentina",away:"Cagliari",channels:["📺 SportyNet"]},
-  {date:"2026-12-06",time:"11:00",comp:"Campeonato Inglês (13ª Rodada)",home:"Newcastle",away:"Sunderland",channels:["📺 Disney+"]},
-  
-  {date:"2026-12-06",time:"11:00",comp:"Campeonato Italiano (14ª Rodada)",home:"Lazio",away:"Atalanta",channels:["📺 Disney+"]},
-  
-  {date:"2026-12-06",time:"12:15",comp:"Campeonato Espanhol (15ª Rodada)",home:"Athletic Bilbao",away:"Real Madrid",channels:["📺 Cazé TV"]},
-  
-  {date:"2026-12-06",time:"13:30",comp:"Campeonato Inglês (13ª Rodada)",home:"Tottenham",away:"Arsenal",channels:["📺 ESPN"]},
-  
-  {date:"2026-12-06",time:"14:00",comp:"Campeonato Italiano (14ª Rodada)",home:"Juventus",away:"Udinese",channels:["📺 Disney+"]},
-  
-  {date:"2026-12-06",time:"14:30",comp:"Campeonato Espanhol (15ª Rodada)",home:"Getafe",away:"Valencia",channels:["📺 Cazé TV"]},
-  
-  {date:"2026-12-06",time:"16:00",comp:"Copa do Brasil (FINAL)",home:"Grêmio",away:"Palmeiras",channels:["📺 Globo","SporTV","Premiere"]},
-  
-  {date:"2026-12-06",time:"16:45",comp:"Campeonato Italiano (14ª Rodada)",home:"Milan",away:"Parma",channels:["📺 Disney+"]},
-  
-  {date:"2026-12-06",time:"17:00",comp:"Campeonato Espanhol (15ª Rodada)",home:"Atlético de Madrid",away:"Betis",channels:["📺 Cazé TV"]},
-  
-  {date:"2026-12-05",time:"09:30",comp:"Campeonato Inglês (14ª Rodada)",home:"Chelsea",away:"Liverpool",channels:["📺 ESPN"]},
-  
-  {date:"2026-12-05",time:"11:00",comp:"Campeonato Italiano (14ª Rodada)",home:"Monza",away:"Como",channels:["📺 ESPN 2"]},
-  
-  {date:"2026-12-05",time:"12:00",comp:"Campeonato Inglês (14ª Rodada)",home:"Bournemouth",away:"Hull City",channels:["📺 ESPN"]},
-  
-  {date:"2026-12-05",time:"12:30",comp:"Campeonato Português (13ª Rodada)",home:"Nacional-POR",away:"Benfica",channels:["📺 ESPN 4"]},
-  
-  {date:"2026-12-05",time:"14:00",comp:"Campeonato Italiano (14ª Rodada)",home:"Frosinone",away:"Internazionale",channels:["📺 Disney+"]},
-  
-  {date:"2026-12-05",time:"14:30",comp:"Campeonato Inglês (14ª Rodada)",home:"Nottingham Forest",away:"Brighton",channels:["📺 ESPN"]},
-  
-  {date:"2026-12-05",time:"14:30",comp:"Eliminatórias da UEFA Feminina (Repescagem - 2ª fase - VOLTA)",home:"Inglaterra",away:"Ucrânia",channels:["📺 ESPN 2"]},
-  
-  {date:"2026-12-05",time:"15:00",comp:"Campeonato Português (13ª Rodada)",home:"Santa Clara",away:"Porto",channels:["📺 ESPN 4"]},
-  
-  {date:"2026-12-05",time:"16:45",comp:"Campeonato Italiano (14ª Rodada)",home:"Napoli",away:"Lecce",channels:["📺 ESPN"]},
-  
-  {date:"2026-12-05",time:"17:00",comp:"Campeonato Inglês (14ª Rodada)",home:"Brentford",away:"Manchester City",channels:["📺 Disney+"]},
-  
-  {date:"2026-12-03",time:"17:00",comp:"Copa do Rei (32 avos de final)",home:"Zaragoza",away:"Burgos",channels:["📺 Disney+"]},
-  
-  {date:"2026-12-03",time:"17:00",comp:"Copa do Rei (32 avos de final)",home:"Coria",away:"Málaga",channels:["📺 Disney+"]},
-  
-  {date:"2026-12-03",time:"17:00",comp:"Copa do Rei (32 avos de final)",home:"Amorebieta",away:"Osasuna",channels:["📺 Disney+"]},
-  
-  {date:"2026-12-03",time:"17:00",comp:"Copa do Rei (32 avos de final)",home:"Jaén",away:"Valencia",channels:["📺 ESPN 4"]},
-  
-  {date:"2026-12-03",time:"17:00",comp:"Campeonato Inglês (13ª Rodada)",home:"Tottenham",away:"Fulham",channels:["📺 ESPN"]},
-  
-  {date:"2026-12-03",time:"15:00",comp:"Copa do Rei (32 avos de final)",home:"Real Avila",away:"Getafe",channels:["📺 Disney+"]},
-  
-  {date:"2026-12-03",time:"15:00",comp:"Copa do Rei (32 avos de final)",home:"Atlético Paso",away:"Sevilla",channels:["📺 ESPN 4"]},
-  
-  {date:"2026-12-03",time:"14:30",comp:"Campeonato Saudita (14ª Rodada)",home:"Al-Hilal",away:"Al-Diriyah",channels:["📺 XSports","📺 BandSports"]},
-  
-{date:"2026-11-25",time:"14:45",comp:"Champions League (Fase de Liga - 5ª R)",home:"Sabah Baku",away:"Barcelona",channels:["📺 TNT","HBO Max"]},
-{date:"2026-11-25",time:"14:45",comp:"Champions League (Fase de Liga - 5ª R)",home:"Slavia Praga",away:"Villarreal",channels:["📺 Space","HBO Max"]},
-{date:"2026-11-25",time:"17:00",comp:"Champions League (Fase de Liga - 5ª R)",home:"PSG",away:"Roma",channels:["📺 TNT","HBO Max"]},
-{date:"2026-11-25",time:"17:00",comp:"Champions League (Fase de Liga - 5ª R)",home:"Lille",away:"Bayern de Munique",channels:["📺 Space","HBO Max"]},
-{date:"2026-11-25",time:"17:00",comp:"Champions League (Fase de Liga - 5ª R)",home:"Atlético de Madrid",away:"Viking",channels:["📺 HBO Max"]},
-{date:"2026-11-25",time:"17:00",comp:"Champions League (Fase de Liga - 5ª R)",home:"Club Brugge",away:"Liverpool",channels:["📺 HBO Max"]},
-{date:"2026-11-25",time:"17:00",comp:"Champions League (Fase de Liga - 5ª R)",home:"Internazionale",away:"Stuttgart",channels:["📺 HBO Max"]},
-{date:"2026-11-25",time:"17:00",comp:"Champions League (Fase de Liga - 5ª R)",home:"Shakhtar",away:"Fenerbahçe",channels:["📺 HBO Max"]},
-{date:"2026-11-25",time:"17:00",comp:"Champions League (Fase de Liga - 5ª R)",home:"Sporting",away:"Manchester United",channels:["📺 HBO Max"]},
-{date:"2026-11-25",time:"20:00",comp:"Brasileirão - Série A (36ª Rodada)",home:"Atlético-MG",away:"Corinthians",channels:["📺 Premiere"]},
-{date:"2026-11-25",time:"21:00",comp:"Campeonato Argentino (Oitavas de final)",home:"Boca Juniors",away:"Ind. Rivadavia",channels:["📺 ESPN 4"]},
 
 
 
@@ -948,187 +747,30 @@ const gamesData = [
 
   /* Sexta-feira — 06/11/2026 */
   /* Segunda-feira — 09/11/2026 */
-  {date:"2026-11-09",time:"21:00",comp:"Campeonato Paulista Sub-20 (Semifinal - VOLTA)",home:"Corinthians",away:"Palmeiras",channels:["📺 YouTube (Paulistão)"]},
   /* Terça-feira — 10/11/2026 */
-  {date:"2026-11-10",time:"14:45",comp:"Women's Champions League (Fase de Liga - 4ª R)",home:"Hacken",away:"Chelsea",channels:["📺 YouTube (ESPN Brasil)","📺 Disney+"]},
-  {date:"2026-11-10",time:"14:45",comp:"Women's Champions League (Fase de Liga - 4ª R)",home:"Real Madrid",away:"Paris FC",channels:["📺 ESPN 4"]},
-  {date:"2026-11-10",time:"17:00",comp:"Women's Champions League (Fase de Liga - 4ª R)",home:"Roma",away:"Servette",channels:["📺 Disney+"]},
-  {date:"2026-11-10",time:"17:00",comp:"Women's Champions League (Fase de Liga - 4ª R)",home:"Internazionale",away:"Manchester City",channels:["📺 ESPN 4"]},
-  {date:"2026-11-10",time:"17:00",comp:"Women's Champions League (Fase de Liga - 4ª R)",home:"PSG",away:"Bayern de Munique",channels:["📺 ESPN"]},
   /* Quarta-feira — 11/11/2026 */
-  {date:"2026-11-11",time:"14:45",comp:"Women's Champions League (Fase de Liga - 4ª R)",home:"Leuven",away:"Koge",channels:["📺 ESPN 4"]},
-  {date:"2026-11-11",time:"15:30",comp:"Taça Fares Lopes (1ª Fase - 2ª R)",home:"Tirol",away:"Fortaleza",channels:["📺 YouTube (Metrópoles Esportes)"]},
-  {date:"2026-11-11",time:"17:00",comp:"Women's Champions League (Fase de Liga - 4ª R)",home:"Benfica",away:"Austria Vienna",channels:["📺 Disney+"]},
-  {date:"2026-11-11",time:"17:00",comp:"Women's Champions League (Fase de Liga - 4ª R)",home:"Juventus",away:"Lyon",channels:["📺 ESPN"]},
-  {date:"2026-11-11",time:"19:00",comp:"Brasileirão - Série B (38ª Rodada)",home:"Londrina",away:"Náutico",channels:["📺 Disney+"]},
   /* Quinta-feira — 12/11/2026 */
-  {date:"2026-11-12",time:"14:00",comp:"UEFA Nations League - C (Grupo C2 - 5ª R)",home:"Armênia",away:"Chipre",channels:["📺 ESPN 3"]},
-  {date:"2026-11-12",time:"14:45",comp:"Women's Champions League (Fase de Liga - 4ª R)",home:"Barcelona",away:"Arsenal",channels:["📺 ESPN 4"]},
-  {date:"2026-11-12",time:"16:45",comp:"UEFA Nations League - A (Grupo A3 - 5ª R)",home:"Inglaterra",away:"Croácia",channels:["📺 ESPN 4"]},
-  {date:"2026-11-12",time:"16:45",comp:"UEFA Nations League - A (Grupo A1 - 5ª R)",home:"Itália",away:"França",channels:["📺 ESPN"]},
-  {date:"2026-11-12",time:"19:00",comp:"Taça Fares Lopes (1ª Fase - 2ª R)",home:"Ceará",away:"Atlético Cearense",channels:["📺 YouTube (Metrópoles Esportes)"]},
   /* Sexta-feira — 13/11/2026 */
-  {date:"2026-11-13",time:"16:45",comp:"UEFA Nations League - A (Grupo A2 - 5ª R)",home:"Países Baixos",away:"Grécia",channels:["📺 ESPN"]},
-  {date:"2026-11-13",time:"16:45",comp:"UEFA Nations League - A (Grupo A2 - 5ª R)",home:"Sérvia",away:"Alemanha",channels:["📺 SporTV"]},
-  {date:"2026-11-13",time:"16:45",comp:"UEFA Nations League - B (Grupo B1 - 5ª R)",home:"Escócia",away:"Macedônia do Norte",channels:["📺 YouTube (ESPN Brasil)","Disney+"]},
-  {date:"2026-11-13",time:"16:45",comp:"UEFA Nations League - B (Grupo B1 - 5ª R)",home:"Eslovênia",away:"Suíça",channels:["📺 ESPN 4"]},
-  {date:"2026-11-13",time:"17:00",comp:"Copa do Rei (64 avos de final)",home:"Salamanca",away:"Celta de Vigo",channels:["📺 ESPN 3"]},
-  {date:"2026-11-13",time:"19:15",comp:"Amistoso Sub-20",home:"Brasil",away:"Peru",channels:["📺 YouTube (TNT Sports)"]},
   /* Sábado — 14/11/2026 */
-  {date:"2026-11-14",time:"07:15",comp:"Amistoso",home:"Japão",away:"Brasil",channels:["📺 Globo","SporTV"]},
-  {date:"2026-11-14",time:"08:45",comp:"Taça Fares Lopes (1ª Fase - 2ª R)",home:"Fortaleza",away:"Palmácia",channels:["📺 YouTube (Metrópoles Esportes)"]},
-  {date:"2026-11-14",time:"11:00",comp:"UEFA Nations League - B (Grupo B3 - 5ª R)",home:"Kosovo",away:"Israel",channels:["📺 ESPN"]},
-  {date:"2026-11-14",time:"14:00",comp:"UEFA Nations League - A (Grupo A4 - 5ª R)",home:"Noruega",away:"País de Gales",channels:["📺 ESPN"]},
-  {date:"2026-11-14",time:"16:30",comp:"Brasileirão - Série B (38ª Rodada)",home:"Criciúma",away:"Novorizontino",channels:["📺 ESPN 4"]},
-  {date:"2026-11-14",time:"16:30",comp:"Brasileirão - Série B (38ª Rodada)",home:"Fortaleza",away:"Vila Nova",channels:["📺 ESPN"]},
-  {date:"2026-11-14",time:"16:30",comp:"Brasileirão - Série B (38ª Rodada)",home:"Juventude",away:"Botafogo-SP",channels:["📺 ESPN 2"]},
-  {date:"2026-11-14",time:"16:30",comp:"Brasileirão - Série B (38ª Rodada)",home:"São Bernardo FC",away:"Athletic Club",channels:["📺 Premiere"]},
-  {date:"2026-11-14",time:"16:45",comp:"UEFA Nations League - B (Grupo B4 - 5ª R)",home:"Suécia",away:"Bósnia",channels:["📺 ESPN 3"]},
-  {date:"2026-11-14",time:"18:30",comp:"Brasileirão - Série A (35ª Rodada)",home:"Mirassol",away:"Atlético-MG",channels:["📺 Prime Video"]},
-  {date:"2026-11-14",time:"19:00",comp:"Copa Argentina (Semifinal)",home:"Banfield",away:"Boca Juniors",channels:["📺 XSports"]},
-  {date:"2026-11-14",time:"20:30",comp:"Brasileirão - Série A (35ª Rodada)",home:"Chapecoense",away:"Vasco",channels:["📺 Premiere"]},
   /* Domingo — 15/11/2026 */
-  {date:"2026-11-15",time:"14:00",comp:"UEFA Nations League - C (Grupo C1 - 6ª R)",home:"Belarus",away:"Albânia",channels:["📺 ESPN"]},
-  {date:"2026-11-15",time:"15:00",comp:"Copa da Liga do Peru (FINAL)",home:"Sporting Cristal",away:"Atlético Alianza",channels:["📺 YouTube (Canal Gol BR)"]},
-  {date:"2026-11-15",time:"16:45",comp:"UEFA Nations League - A (Grupo A1 - 6ª R)",home:"Bélgica",away:"Itália",channels:["📺 ESPN"]},
-  {date:"2026-11-15",time:"16:45",comp:"UEFA Nations League - A (Grupo A1 - 6ª R)",home:"França",away:"Turquia",channels:["📺 SporTV"]},
   /* Segunda-feira — 16/11/2026 */
-  {date:"2026-11-16",time:"14:00",comp:"Campeonato Alemão Feminino (10ª Rodada)",home:"Stuttgart",away:"Bayer Leverkusen",channels:["📺 YouTube (CONCACAF)"]},
-  {date:"2026-11-16",time:"16:00",comp:"CONCACAF Nations League (Liga B)",home:"Guadalupe",away:"Bermuda",channels:["📺 YouTube (CONCACAF)"]},
-  {date:"2026-11-16",time:"16:00",comp:"CONCACAF Nations League (Liga B)",home:"Guiana",away:"Porto Rico",channels:["📺 YouTube (CONCACAF)"]},
-  {date:"2026-11-16",time:"16:45",comp:"UEFA Nations League - A (Grupo A2 - 6ª R)",home:"Alemanha",away:"Países Baixos",channels:["📺 ESPN"]},
-  {date:"2026-11-16",time:"16:45",comp:"UEFA Nations League - B (Grupo B1 - 6ª R)",home:"Suíça",away:"Escócia",channels:["📺 ESPN 4"]},
-  {date:"2026-11-16",time:"17:00",comp:"CONCACAF Nations League (Liga B)",home:"Cuba",away:"Granada",channels:["📺 YouTube (CONCACAF)"]},
-  {date:"2026-11-16",time:"21:00",comp:"CONCACAF Nations League (Final)",home:"Martinica",away:"Aruba",channels:["📺 YouTube (CONCACAF)"]},
-  {date:"2026-11-16",time:"21:00",comp:"CONCACAF Nations League (Final)",home:"Trinidad e Tobago",away:"Antigua e Barbuda",channels:["📺 YouTube (CONCACAF)"]},
-  {date:"2026-11-16",time:"22:00",comp:"CONCACAF Nations League (Quartas de final)",home:"Canadá",away:"Guatemala",channels:["📺 YouTube (CONCACAF)"]},
   /* Terça-feira — 17/11/2026 */
-  {date:"2026-11-17",time:"07:00",comp:"Amistoso",home:"Brasil",away:"Singapura",channels:["📺 SporTV"]},
-  {date:"2026-11-17",time:"16:00",comp:"CONCACAF Nations League (Liga B)",home:"Belize",away:"Sint Maarten",channels:["📺 YouTube (CONCACAF)"]},
-  {date:"2026-11-17",time:"16:00",comp:"CONCACAF Nations League (Liga B)",home:"Dominica",away:"Ilhas Cayman",channels:["📺 YouTube (CONCACAF)"]},
-  {date:"2026-11-17",time:"16:00",comp:"CONCACAF Nations League (Liga B)",home:"Santa Lucia",away:"Barbados",channels:["📺 YouTube (CONCACAF)"]},
-  {date:"2026-11-17",time:"17:00",comp:"CONCACAF Nations League (Liga B)",home:"São Cristóvão e Névis",away:"Bonaire",channels:["📺 YouTube (CONCACAF)"]},
-  {date:"2026-11-17",time:"19:00",comp:"Copa do Brasil Sub-20 (Semifinal)",home:"Atlético-MG",away:"São Paulo",channels:["📺 SporTV 2"]},
-  {date:"2026-11-17",time:"21:00",comp:"CONCACAF Nations League (Liga B)",home:"Guiana Francesa",away:"São Vicente e Granadinas",channels:["📺 YouTube (CONCACAF)"]},
-  {date:"2026-11-17",time:"21:00",comp:"CONCACAF Nations League (Quartas de final)",home:"Estados Unidos",away:"Haiti",channels:["📺 YouTube (CONCACAF)"]},
-  {date:"2026-11-17",time:"22:00",comp:"CONCACAF Nations League (Play-in - VOLTA)",home:"El Salvador",away:"São Martinho",channels:["📺 YouTube (CONCACAF)"]},
-  {date:"2026-11-17",time:"23:30",comp:"CONCACAF Nations League (Quartas de final)",home:"México",away:"Jamaica",channels:["📺 YouTube (CONCACAF)"]},
   /* Quarta-feira — 18/11/2026 */
-  {date:"2026-11-18",time:"00:00",comp:"CONCACAF Nations League",home:"Nicarágua",away:"Montserrat",channels:["📺 YouTube (CONCACAF)"]},
-  {date:"2026-11-18",time:"16:30",comp:"Copa do Brasil Sub-20 (Semifinal - IDA)",home:"Operário-PR",away:"Palmeiras",channels:["📺 SporTV"]},
-  {date:"2026-11-18",time:"19:30",comp:"Brasileirão - Série A (35ª Rodada)",home:"Coritiba",away:"Santos",channels:["📺 Record","Premiere"]},
-  {date:"2026-11-18",time:"20:00",comp:"Brasileirão - Série A (35ª Rodada)",home:"Remo",away:"Chapecoense",channels:["📺 Premiere"]},
-  {date:"2026-11-18",time:"20:30",comp:"Brasileirão - Série A (35ª Rodada)",home:"Flamengo",away:"Athletico-PR",channels:["📺 SporTV","Premiere"]},
-  {date:"2026-11-18",time:"20:30",comp:"Brasileirão - Série A (35ª Rodada)",home:"Cruzeiro",away:"Palmeiras",channels:["📺 Premiere"]},
-  {date:"2026-11-18",time:"21:30",comp:"Brasileirão - Série A (35ª Rodada)",home:"Corinthians",away:"Botafogo",channels:["📺 Premiere"]},
-  {date:"2026-11-18",time:"21:30",comp:"Brasileirão - Série A (35ª Rodada)",home:"Grêmio",away:"Bahia",channels:["📺 Premiere"]},
   /* Quinta-feira — 19/11/2026 */
-  {date:"2026-11-19",time:"13:30",comp:"Campeonato Russo (15ª Rodada)",home:"Rostov",away:"Krylia Sovetov",channels:["📺 YouTube (Canal Gol BR)"]},
-  {date:"2026-11-19",time:"15:00",comp:"Campeonato Norueguês (27ª Rodada)",home:"Molde",away:"Bodo/Glimt",channels:["📺 YouTube (Canal Gol BR)"]},
-  {date:"2026-11-19",time:"16:30",comp:"Campeonato Espanhol (13ª Rodada)",home:"Athletic Bilbao",away:"Espanyol",channels:["📺 SportyNet"]},
-  {date:"2026-11-19",time:"19:30",comp:"Brasileirão - Série A (35ª Rodada)",home:"Vasco",away:"Internacional",channels:["📺 SporTV","Premiere"]},
-  {date:"2026-11-19",time:"19:30",comp:"Brasileirão - Série A (35ª Rodada)",home:"Vitória",away:"RB Bragantino",channels:["📺 Premiere"]},
-  {date:"2026-11-19",time:"21:30",comp:"Brasileirão - Série A (35ª Rodada)",home:"São Paulo",away:"Fluminense",channels:["📺 Globo","Premiere"]},
   /* Sábado — 21/11/2026 */
-  {date:"2026-11-21",time:"09:30",comp:"Campeonato Inglês (11ª Rodada)",home:"Manchester City",away:"Fulham",channels:["📺 ESPN"]},
-  {date:"2026-11-21",time:"11:00",comp:"Campeonato Italiano (12ª Rodada)",home:"Lazio",away:"Lecce",channels:["📺 ESPN 3"]},
-  {date:"2026-11-21",time:"11:30",comp:"Campeonato Alemão (10ª Rodada)",home:"B. M'gladbach",away:"Borussia Dortmund",channels:["📺 SportyNet"]},
-  {date:"2026-11-21",time:"12:00",comp:"Campeonato Inglês (11ª Rodada)",home:"Chelsea",away:"Leeds",channels:["📺 ESPN"]},
-  {date:"2026-11-21",time:"14:00",comp:"Campeonato Italiano (12ª Rodada)",home:"Parma",away:"Roma",channels:["📺 ESPN"]},
-  {date:"2026-11-21",time:"16:30",comp:"Brasileirão - Série A (36ª Rodada)",home:"Palmeiras",away:"Flamengo",channels:["📺 Globo","Premiere"]},
-  {date:"2026-11-21",time:"16:45",comp:"Campeonato Italiano (12ª Rodada)",home:"Napoli",away:"Torino",channels:["📺 ESPN 4"]},
-  {date:"2026-11-21",time:"17:30",comp:"Brasileirão - Série A (36ª Rodada)",home:"Bahia",away:"Coritiba",channels:["📺 Premiere"]},
-  {date:"2026-11-21",time:"19:30",comp:"Sul-Americana (FINAL)",home:"Atlético-MG",away:"Boca Juniors",channels:["📺 SBT","ESPN","Disney+"]},
-  {date:"2026-11-21",time:"21:00",comp:"Brasileirão - Série A (36ª Rodada)",home:"Chapecoense",away:"Cruzeiro",channels:["📺 Premiere"]},
   /* Domingo — 22/11/2026 */
-  {date:"2026-11-22",time:"16:00",comp:"Brasileirão - Série A (36ª Rodada)",home:"Athletico-PR",away:"Remo",channels:["📺 Premiere"]},
-  {date:"2026-11-22",time:"16:00",comp:"Brasileirão - Série B (Play-off de Acesso - IDA)",home:"Criciúma",away:"Fortaleza",channels:["📺 RedeTV!","ESPN","SportyNet"]},
-  {date:"2026-11-22",time:"18:30",comp:"Brasileirão - Série A (36ª Rodada)",home:"Fluminense",away:"Mirassol",channels:["📺 Record","Premiere"]},
-  {date:"2026-11-22",time:"18:30",comp:"Brasileirão - Série B (Play-off de Acesso - IDA)",home:"Atlético-GO",away:"Vila Nova",channels:["📺 XSports","ESPN"]},
-  {date:"2026-11-22",time:"19:30",comp:"Brasileirão - Série A (36ª Rodada)",home:"RB Bragantino",away:"Vasco",channels:["📺 SporTV","Premiere"]},
   /* Segunda-feira — 23/11/2026 */
-  {date:"2026-11-23",time:"19:30",comp:"Brasileirão - Série A (36ª Rodada)",home:"Internacional",away:"Vitória",channels:["📺 Premiere"]},
-  {date:"2026-11-23",time:"20:00",comp:"Brasileirão - Série A (36ª Rodada)",home:"Botafogo",away:"São Paulo",channels:["📺 Prime Video"]},
-  {date:"2026-11-23",time:"21:00",comp:"Brasileirão - Série A (36ª Rodada)",home:"Santos",away:"Grêmio",channels:["📺 SporTV","Premiere"]},
-  {date:"2026-11-24",time:"14:45",comp:"Champions League (Fase de Liga - 5ª R)",home:"Bodø/Glimt",away:"LASK Linz",channels:["📺 Space","HBO Max"]},
-  {date:"2026-11-24",time:"14:45",comp:"Champions League (Fase de Liga - 5ª R)",home:"Galatasaray",away:"Aston Villa",channels:["📺 TNT","HBO Max"]},
-  {date:"2026-11-24",time:"17:00",comp:"Champions League (Fase de Liga - 5ª R)",home:"Arsenal",away:"Borussia Dortmund",channels:["📺 YouTube (TNT Sports)","HBO Max"]},
-  {date:"2026-11-24",time:"17:00",comp:"Champions League (Fase de Liga - 5ª R)",home:"Como",away:"AEK",channels:["📺 HBO Max"]},
-  {date:"2026-11-24",time:"17:00",comp:"Champions League (Fase de Liga - 5ª R)",home:"Feyenoord",away:"Porto",channels:["📺 HBO Max"]},
-  {date:"2026-11-24",time:"17:00",comp:"Champions League (Fase de Liga - 5ª R)",home:"Manchester City",away:"Napoli",channels:["📺 Space","HBO Max"]},
-  {date:"2026-11-24",time:"17:00",comp:"Champions League (Fase de Liga - 5ª R)",home:"RB Leipzig",away:"Lens",channels:["📺 HBO Max"]},
-  {date:"2026-11-24",time:"17:00",comp:"Champions League (Fase de Liga - 5ª R)",home:"Real Madrid",away:"PSV",channels:["📺 SBT","+SBT","TNT","HBO Max"]},
-  {date:"2026-11-24",time:"17:00",comp:"Champions League (Fase de Liga - 5ª R)",home:"Slovan Bratislava",away:"Betis",channels:["📺 HBO Max"]},
-  {date:"2026-11-24",time:"17:00",comp:"Campeonato Escocês (14ª Rodada)",home:"Rangers",away:"Aberdeen",channels:["📺 YouTube (Canal Gol BR)"]},
-  {date:"2026-11-24",time:"18:00",comp:"Brasileirão - Série A (37ª Rodada)",home:"Chapecoense",away:"Palmeiras",channels:["📺 Record","Premiere"]},
   /* Quinta-feira — 26/11/2026 */
-  {date:"2026-11-26",time:"14:45",comp:"Europa League (Fase de Liga - 5ª R)",home:"Olympiakos Piraeus",away:"Milan",channels:["📺 CazéTV"]},
-  {date:"2026-11-26",time:"17:00",comp:"Europa League (Fase de Liga - 5ª R)",home:"Juventus",away:"Omonia Nicosia",channels:["📺 CazéTV"]},
-  {date:"2026-11-26",time:"20:00",comp:"Brasileirão - Série A (37ª Rodada)",home:"São Paulo",away:"Remo",channels:["📺 Premiere"]},
   /* Sexta-feira — 27/11/2026 */
-  {date:"2026-11-27",time:"17:00",comp:"Premier League (12ª Rodada)",home:"Nottingham Forest",away:"Chelsea",channels:["📺 ESPN","Disney+"]},
-  {date:"2026-11-27",time:"20:00",comp:"Brasileirão - Série A (37ª Rodada)",home:"Fluminense",away:"Cruzeiro",channels:["📺 Premiere"]},
-  {date:"2026-11-27",time:"20:00",comp:"Brasileirão - Série B",home:"Vila Nova",away:"Atlético Goianiense",channels:["📺 ESPN"]},
   /* Sábado — 28/11/2026 */
-  {date:"2026-11-28",time:"09:15",comp:"Campeonato Saudita (13ª Rodada)",home:"Al-Hazem",away:"Al-Nassr",channels:["📺 Band Sports"]},
-  {date:"2026-11-28",time:"11:30",comp:"Campeonato Alemão (11ª Rodada)",home:"Hamburgo",away:"Bayern de Munique",channels:["📺 SportyNet"]},
-  {date:"2026-11-28",time:"12:00",comp:"Campeonato Inglês (12ª Rodada)",home:"Manchester United",away:"Brentford",channels:["📺 Disney+"]},
-  {date:"2026-11-28",time:"16:45",comp:"Campeonato Italiano (13ª Rodada)",home:"Internazionale",away:"Genoa",channels:["📺 ESPN 4","Disney+"]},
-  {date:"2026-11-28",time:"17:00",comp:"Libertadores (FINAL)",home:"Palmeiras",away:"Estudiantes",channels:["📺 Globo","ESPN","Disney+"]},
-  {date:"2026-11-28",time:"17:00",comp:"Campeonato Espanhol (14ª Rodada)",home:"Real Madrid",away:"Alavés",channels:["📺 CazéTV"]},
-  {date:"2026-11-28",time:"20:00",comp:"Brasileirão - Série B (Play-off de Acesso - VOLTA) — IDA 0x1",home:"Fortaleza",away:"Criciúma",channels:["📺 RedeTV!","ESPN","SportyNet","Disney+"]},
-  {date:"2026-11-28",time:"21:00",comp:"Brasileirão - Série A (37ª Rodada)",home:"Botafogo",away:"Bahia",channels:["📺 Premiere"]},
   /* Domingo — 29/11/2026 */
-  {date:"2026-11-29",time:"09:00",comp:"Campeonato Inglês (12ª Rodada)",home:"Everton",away:"Liverpool",channels:["📺 Disney+"]},
-  {date:"2026-11-29",time:"13:30",comp:"Campeonato Inglês (12ª Rodada)",home:"Arsenal",away:"Manchester City",channels:["📺 Disney+"]},
-  {date:"2026-11-29",time:"16:00",comp:"Brasileirão - Série A (37ª Rodada)",home:"Coritiba",away:"Flamengo",channels:["📺 Globo (PR, RJ e parte da rede)","Premiere"]},
-  {date:"2026-11-29",time:"16:00",comp:"Brasileirão - Série A (37ª Rodada)",home:"Vitória",away:"Santos",channels:["📺 Globo (BA, SP e parte da rede)","Premiere"]},
-  {date:"2026-11-29",time:"16:45",comp:"Campeonato Italiano (13ª Rodada)",home:"Como",away:"Juventus",channels:["📺 Disney+"]},
-  {date:"2026-11-29",time:"18:30",comp:"Brasileirão - Série A (37ª Rodada)",home:"Mirassol",away:"Athletico-PR",channels:["📺 Premiere"]},
-  {date:"2026-11-29",time:"18:30",comp:"Brasileirão - Série A (37ª Rodada)",home:"Internacional",away:"RB Bragantino",channels:["📺 Premiere"]},
-  {date:"2026-11-29",time:"18:30",comp:"Brasileirão - Série A (37ª Rodada)",home:"Corinthians",away:"Grêmio",channels:["📺 Prime Video"]},
-  {date:"2026-11-29",time:"19:30",comp:"Brasileirão - Série A (37ª Rodada)",home:"Atlético-MG",away:"Vasco",channels:["📺 SporTV","Premiere"]},
   /* Segunda-feira — 30/11/2026 */
-  {date:"2026-11-30",time:"14:30",comp:"Campeonato Italiano (13ª Rodada)",home:"Lecce",away:"Atalanta",channels:["📺 Disney+"]},
-  {date:"2026-11-30",time:"16:45",comp:"Campeonato Italiano (13ª Rodada)",home:"Cagliari",away:"Milan",channels:["📺 Disney+"]},
-  {date:"2026-11-30",time:"17:15",comp:"Campeonato Português (12ª Rodada)",home:"Benfica",away:"Famalicão",channels:["📺 Disney+"]},
-  {date:"2026-11-30",time:"21:00",comp:"Copinha Feminina (Grupo A - 3ª R)",home:"Palmeiras",away:"Flamengo",channels:["📺 TV Brasil"]},
   /* Terça-feira — 01/12/2026 */
-  {date:"2026-12-01",time:"11:00",comp:"Copinha Feminina (Grupo B - 3ª R)",home:"Atlético-MG",away:"Ação",channels:["📺 YouTube (Paulistão)"]},
-  {date:"2026-12-01",time:"17:00",comp:"Campeonato Inglês (13ª Rodada)",home:"Coventry City",away:"Ipswich Town",channels:["📺 Disney+"]},
-  {date:"2026-12-01",time:"17:00",comp:"Copa Itália (Oitavas de final)",home:"Internazionale",away:"Genoa",channels:["📺 SportyNet"]},
-  {date:"2026-12-01",time:"17:00",comp:"Copinha Feminina (Grupo E - 3ª R)",home:"Internacional",away:"Sport",channels:["📺 YouTube (Paulistão)"]},
-  {date:"2026-12-01",time:"21:00",comp:"Copinha Feminina (Grupo E - 3ª R)",home:"Santos",away:"Botafogo",channels:["📺 TV Brasil"]},
   /* Quarta-feira — 02/12/2026 */
-  
-  {date:"2026-12-02",time:"14:00",comp:"Copa da Alemanha (Oitavas de final)",home:"Bayer Leverkusen",away:"RB Leipzig",channels:["📺 ESPN 2","Disney+"]},
-  {date:"2026-12-02",time:"16:30",comp:"Campeonato Inglês (13ª Rodada)",home:"Liverpool",away:"Sunderland",channels:["📺 ESPN 4","Disney+"]},
-  {date:"2026-12-02",time:"16:30",comp:"Campeonato Inglês (13ª Rodada)",home:"Chelsea",away:"Crystal Palace",channels:["📺 Disney+"]},
-  {date:"2026-12-02",time:"16:30",comp:"Campeonato Inglês (13ª Rodada)",home:"Manchester City",away:"Leeds",channels:["📺 Disney+"]},
-  {date:"2026-12-02",time:"17:15",comp:"Campeonato Inglês (13ª Rodada)",home:"Brentford",away:"Arsenal",channels:["📺 ESPN","Disney+"]},
-  {date:"2026-12-02",time:"17:15",comp:"Campeonato Inglês (13ª Rodada)",home:"Newcastle",away:"Manchester United",channels:["📺 ESPN 2","Disney+"]},
-  {date:"2026-12-02",time:"17:15",comp:"Campeonato Inglês (13ª Rodada)",home:"Aston Villa",away:"Everton",channels:["📺 Disney+"]},
-  {date:"2026-12-02",time:"20:00",comp:"Copa Argentina (FINAL)",home:"Boca Juniors",away:"Platense",channels:["📺 XSports","YouTube (XSports)"]},
-  {date:"2026-12-02",time:"21:30",comp:"Brasileirão - Série A (38ª Rodada)",home:"Santos",away:"Botafogo",channels:["📺 YouTube (GE TV)","Globo (cidade de Santos, RJ e parte da rede)","Premiere"]},
-  {date:"2026-12-02",time:"21:30",comp:"Brasileirão - Série A (38ª Rodada)",home:"Athletico-PR",away:"São Paulo",channels:["📺 YouTube (CazéTV)","Record","Premiere"]},
-  {date:"2026-12-02",time:"21:30",comp:"Brasileirão - Série A (38ª Rodada)",home:"Flamengo",away:"Chapecoense",channels:["📺 Premiere"]},
-  {date:"2026-12-02",time:"21:30",comp:"Brasileirão - Série A (38ª Rodada)",home:"Vasco da Gama",away:"Vitória",channels:["📺 Prime Video"]},
-  {date:"2026-12-02",time:"21:30",comp:"Brasileirão - Série A (38ª Rodada)",home:"Palmeiras",away:"Coritiba",channels:["📺 Premiere"]},
-  {date:"2026-12-02",time:"21:30",comp:"Brasileirão - Série A (38ª Rodada)",home:"RB Bragantino",away:"Fluminense",channels:["📺 Premiere"]},
-  {date:"2026-12-02",time:"21:30",comp:"Brasileirão - Série A (38ª Rodada)",home:"Cruzeiro",away:"Internacional",channels:["📺 SporTV","Premiere"]},
-  {date:"2026-12-02",time:"21:30",comp:"Brasileirão - Série A (38ª Rodada)",home:"Grêmio",away:"Mirassol",channels:["📺 Globo (RS)","Premiere"]},
-  {date:"2026-12-02",time:"21:30",comp:"Brasileirão - Série A (38ª Rodada)",home:"Bahia",away:"Atlético-MG",channels:["📺 Globo (BA e MG)","Premiere"]},
-  {date:"2026-12-02",time:"21:30",comp:"Brasileirão - Série A (38ª Rodada)",home:"Remo",away:"Corinthians",channels:["📺 Globo (PA, SP e parte da rede)","Premiere"]},
 
   /* Sexta-feira — 04/12/2026 */
-  {date:"2026-12-04",time:"14:00",comp:"Campeonato Turco (14ª Rodada)",home:"Galatasaray",away:"Rizespor",channels:["📺 ESPN 4"]},
-  {date:"2026-12-04",time:"14:30",comp:"Campeonato Saudita (14ª Rodada)",home:"Al-Nassr",away:"Al-Qadsiah",channels:["📺 GOAT"]},
-  {date:"2026-12-04",time:"16:45",comp:"Campeonato Italiano (14ª Rodada)",home:"Bologna",away:"Roma",channels:["📺 ESPN"]},
-  {date:"2026-12-04",time:"16:45",comp:"Campeonato Francês (13ª Rodada)",home:"Toulouse",away:"PSG",channels:["📺 XSports"]},
-  {date:"2026-12-04",time:"17:15",comp:"Campeonato Português (13ª Rodada)",home:"Sporting",away:"Marítimo",channels:["📺 ESPN 4"]},
 
   /* Quinta-feira — 03/12/2026 */
-  {date:"2026-12-03",time:"17:00",comp:"Copa Itália (Oitavas de final)",home:"Juventus",away:"Sassuolo",channels:["📺 SportyNet"]},
 ];
 
 function getLocalDate(){
